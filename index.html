@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Web Page</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Jay Xian">
+    <meta name="viewport" content="width=device-width, initial-scale=0.1">
+</head>
+
+<body>
+    <form name="grocery-list" action="checkout.html" onsubmit = "return validateForm();">
+
+        <h3>Hi! Who are you?</h3>
+
+        <br><br>
+
+        <label for="user"> Username: </label>
+        <input type="text" name="user" id="user" required>
+
+        <br><br>
+
+        <h3>What did you want to buy?</h3>
+
+        <br><br>
+
+        <label for="chips">Piatos:</label>
+        <input type="number" name="chips" id="chips" min="0" required>
+
+        <br><br>
+
+        <label for="soda">Pepsi:</label>
+        <input type="number" name="soda" id="soda" min="0" required>
+
+        <br><br>
+
+        <h3>How much money do you have for payment?</h3>   
+
+        <label for="money">Input Payment:</label>
+        <input type="number" name="money" id="money" min="0" required>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+        <script src="grocery.js"></script>
+
+    </form>
+
+</body>
+
+</html>
